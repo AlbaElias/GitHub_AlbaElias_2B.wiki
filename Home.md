@@ -2,7 +2,7 @@
 
 One Piece es una aventura de piratas. Es la historia de un chico llamado Luffy, inspirado por el pirata Shanks, sale al mar diez años después para convertirse en el Rey de los Piratas.
 
-En esta [Wiki](https://www.google.com) voy a hablar de Luffy y de Zoro,los primeros en formar la tripulación de los Sombrero de Paja (Mugiwaras).
+En esta [Wiki](https://www.google.com) voy a hablar de Luffy y de Zoro, los primeros en formar la tripulación de los Sombrero de Paja (Mugiwaras).
 
 
 | Luffy                                                                                         | Zoro          |
