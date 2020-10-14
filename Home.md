@@ -1,8 +1,12 @@
 ![one piece](https://upload.wikimedia.org/wikipedia/fr/thumb/3/34/One_Piece_%28ja%29_Logo.svg/1200px-One_Piece_%28ja%29_Logo.svg.png)
 
-One Piece es una aventura de piratas. Es la historia de un chico llamado Luffy, inspirado por el pirata Shanks, sale al mar diez años después para convertirse en el Rey de los Piratas.
+## SINOPSIS
+La serie narra la historia de un joven llamado Monkey D. Luffy, que inspirado por su amigo pirata Shanks, comienza un viaje para alcanzar su sueño, ser el Rey de los piratas, para lo cual deberá encontrar el tesoro One Piece dejado por el anterior rey de los piratas Gol D. Roger.
 
-En esta [Wiki](https://github.com/AlbaElias/GitHub_AlbaElias_2B/wiki) voy a hablar de Luffy y de Zoro, los primeros en formar la tripulación de los Sombrero de Paja (Mugiwaras).
+En su viaje, Monkey D. Luffy derrotará a gran cantidad de adversarios. Además, irá conociendo a otros personajes, de los cuales, algunos se unirán a él como miembros de su tripulación mientras que otros le ayudarán por un tiempo, transformándose en valiosas amistades.
+
+## PROTAGONISTAS
+En esta [Wiki](https://github.com/AlbaElias/GitHub_AlbaElias_2B/wiki) voy a hablar únicamente de Luffy y de Zoro, los primeros en formar la tripulación de los Sombrero de Paja (Mugiwaras).
 
 
 | Luffy                                                                                         | Zoro          |
